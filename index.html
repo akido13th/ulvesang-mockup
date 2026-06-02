@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ulvesang — Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Iconos via Unicode / CSS symbols (no dependencia externa) -->
+  <style>
+    /* Estilos específicos de index */
+    .hero { min-height: 65vh; }
+  </style>
+</head>
+<body>
+
+  <!-- ==============================
+       HEADER
+  ============================== -->
+  <header class="site-header" role="banner">
+    <div class="header-top">
+      <a href="index.html" class="site-logo">Ulvesang</a>
+      <div class="header-auth">
+        <a href="404.html" class="link-register">Registrarse</a>
+        <a href="#" class="btn btn-primary btn-sm">Iniciar Sesión</a>
+      </div>
+    </div>
+
+    <div class="nav-search-row">
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav-links"
+                aria-label="Abrir menú" onclick="toggleNav(this)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 6H20"/>
+                  <path d="M7 12H17"/>
+                  <path d="M4 18H20"/>
+                </svg>
+          </button>
+        <ul class="nav-links" id="main-nav-links">
+          <li><a href="musica.html"  class="nav-item"><span class="nav-label">Música</span>   <span class="nav-rune" aria-hidden="true">ᚨ</span></a></li>
+          <li><a href="index.html#lanzamiento" class="nav-item"><span class="nav-label">Noticias</span>  <span class="nav-rune" aria-hidden="true">ᛗ</span></a></li>
+          <li><a href="tienda.html"  class="nav-item"><span class="nav-label">Tienda</span>    <span class="nav-rune" aria-hidden="true">ᚷ</span></a></li>
+          <li><a href="bio.html#galeria"     class="nav-item"><span class="nav-label">Galería</span>   <span class="nav-rune" aria-hidden="true">ᚱ</span></a></li>
+          <li><a href="bio.html"     class="nav-item"><span class="nav-label">Bio</span>       <span class="nav-rune" aria-hidden="true">ᚲ</span></a></li>
+          <li><a href="404.html" class="nav-item"><span class="nav-label">Contacto</span><span class="nav-rune" aria-hidden="true">ᛖ</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-search">
+        <div class="search-wrap">
+          <label for="search-tienda" class="sr-only">Buscar productos</label>
+          <input type="search" id="search-tienda" class="search-input"
+                placeholder="Buscar (productos, música...)" aria-label="Buscar" />
+          <button class="search-btn" aria-label="Buscar">⌕</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Social sidebar (desktop) -->
+  <aside class="social-sidebar" aria-label="Redes sociales">
+    <a href="#" class="socials-icon" aria-label="Spotify">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12
+                12-5.373 12-12S18.627 0 12 0zm5.521
+                17.34a.75.75 0 0 1-1.03.247c-2.82-1.724-6.37-2.114-10.55-1.158
+                a.75.75 0 1 1-.334-1.462c4.574-1.045 8.5-.6
+                11.66 1.33a.75.75 0 0 1 .254 1.043zm1.47-3.273
+                a.938.938 0 0 1-1.287.309c-3.228-1.984-8.147-2.56-11.965-1.4
+                a.938.938 0 1 1-.546-1.794c4.36-1.325
+                9.777-.682 13.49 1.6a.938.938 0 0 1 .308 1.285zm.126-3.407
+                c-3.87-2.297-10.26-2.508-13.95-1.28
+                a1.125 1.125 0 1 1-.712-2.133
+                c4.235-1.412 11.28-1.137 15.81 1.553
+                a1.125 1.125 0 1 1-1.148 1.86z"/>
+      </svg>
+    </a>
+    <a href="#" class="socials-icon" aria-label="Bandcamp">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+        <path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/>
+      </svg>
+    </a>
+    <a href="#" class="socials-icon" aria-label="YouTube">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 
+                3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 
+                3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 
+                3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 
+                0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 
+                12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+      </svg>  
+    </a>
+    <a href="#" class="socials-icon" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/>
+      </svg>
+    </a>
+    <a href="#" class="socials-icon" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/>
+      </svg>
+    </a>
+  </aside>
+
+  <main>
+
+    <!-- ==============================
+         HERO — Video/Imagen principal
+    ============================== -->
+    <section class="hero" aria-label="Introducción">
+      <!-- Placeholder donde iría la imagen/video de fondo -->
+      <div class="hero-placeholder" role="img" aria-label="Imagen de fondo del hero — reemplazar con foto o video"></div>
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="hero-content fade-up">
+        <!-- Botón de reproducción del video/reel -->
+        <button class="hero-play-btn" aria-label="Reproducir video">
+          ▶
+        </button>
+      </div>
+    </section>
+
+    <!-- ==============================
+         ÚLTIMO LANZAMIENTO
+    ============================== -->
+    <section class="section anchor-section" id="lanzamiento">
+      <div class="container">
+        <div class="section-title">
+          <h2>Último Lanzamiento</h2>
+          <div class="ornament">
+            <span class="ornament-icon" aria-hidden="true">⁕</span>
+          </div>
+        </div>
+
+        <!-- Tarjeta del álbum -->
+        <article class="release-card fade-up">
+          <!-- Portada del álbum (placeholder) -->
+          <div class="release-cover">
+            <div class="img-placeholder" style="aspect-ratio:1; min-height:0; width: 100%;"
+                  role="img" aria-label="Portada del álbum The Hunt">
+              <a href="musica.html#album-thehunt" class="img-link"><img src="images/thehunt.jpg" alt="Portada del álbum The Hunt"></a>
+            </div>
+            
+          </div>
+
+          <div class="release-info">
+            <h3 class="release-title">The Hunt</h3>
+            <p class="release-desc">
+              Este álbum trata sobre la ira y el dolor, los lugares oscuros a los que pueden llevarnos,
+              y la perseverancia a pesar de todo.
+            </p>
+
+            <p class="streaming-icons">
+              <span>Escucha en:</span>
+              <a href="#" class="socials-icon" aria-label="Spotify">
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12
+                    12-5.373 12-12S18.627 0 12 0zm5.521
+                    17.34a.75.75 0 0 1-1.03.247c-2.82-1.724-6.37-2.114-10.55-1.158
+                    a.75.75 0 1 1-.334-1.462c4.574-1.045 8.5-.6
+                    11.66 1.33a.75.75 0 0 1 .254 1.043zm1.47-3.273
+                    a.938.938 0 0 1-1.287.309c-3.228-1.984-8.147-2.56-11.965-1.4
+                    a.938.938 0 1 1-.546-1.794c4.36-1.325
+                    9.777-.682 13.49 1.6a.938.938 0 0 1 .308 1.285zm.126-3.407
+                    c-3.87-2.297-10.26-2.508-13.95-1.28
+                    a1.125 1.125 0 1 1-.712-2.133
+                    c4.235-1.412 11.28-1.137 15.81 1.553
+                    a1.125 1.125 0 1 1-1.148 1.86z"/>
+                </svg>
+              </a>
+              <a href="#" class="socials-icon" aria-label="Bandcamp">
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/>
+                </svg>
+              </a>
+              <a href="#" class="socials-icon" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 
+                          3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 
+                          3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 
+                          3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 
+                          0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 
+                          12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>  
+              </a>  
+            </p>
+
+            <div class="release-actions">
+              <a href="tienda.html#panel-cds" class="btn btn-primary">CD/Vinilo</a>
+              <a href="musica.html" class="btn btn-secondary">Más música</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mini reproductor -->
+        <div class="mini-player fade-up fade-up-2" style="margin-top:1px;" aria-label="Reproductor de música">
+          <span class="player-title">Reproduciendo:</span>
+          <span class="player-track">06. The Break</span>
+          <div class="player-controls">
+            <button class="player-btn" aria-label="Lista de canciones">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6H20"/>
+                <path d="M7 12H17"/>
+                <path d="M4 18H20"/>
+              </svg>
+            </button>
+            <button class="player-btn" aria-label="Anterior">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 5L8 12L16 19"/>
+                <path d="M10 5L2 12L10 19"/>
+              </svg>
+            </button>
+            <button class="player-btn play" aria-label="Reproducir / Pausar">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 4V20"/>
+                <path d="M7 4L17 12L7 20"/>
+              </svg>
+            </button>
+            <button class="player-btn" aria-label="Siguiente">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 5L16 12L8 19"/>
+                <path d="M14 5L22 12L14 19"/>
+              </svg>
+            </button>
+            <input type="range" class="player-progress" value="30" min="0" max="100"
+                   aria-label="Progreso de la canción" />
+            <button class="player-btn" aria-label="Volumen">🔊</button>
+            <input type="range" class="player-volume" value="80" min="0" max="100"
+                   aria-label="Volumen" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         PRÓXIMOS SHOWS
+    ============================== -->
+    <section class="section" id="shows" style="padding-top:0;">
+      <div class="container">
+        <div class="section-title">
+          <h2>Próximos Shows</h2>
+          <div class="ornament">
+            <span class="ornament-icon" aria-hidden="true">⁕</span>
+          </div>
+        </div>
+
+        <ul aria-label="Lista de conciertos">
+          <li class="show-row fade-up fade-up-1">
+            <div class="show-info">
+              <span>ARG</span>
+              <span class="show-sep">§</span>
+              <span>30/10/2026</span>
+              <span class="show-sep">§</span>
+              <span>Movistar Arena</span>
+              <span class="show-sep">§</span>
+              <span>Buenos Aires</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm">Boletos</a>
+          </li>
+          <li class="show-row fade-up fade-up-2">
+            <div class="show-info">
+              <span>MEX</span>
+              <span class="show-sep">§</span>
+              <span>15/11/2026</span>
+              <span class="show-sep">§</span>
+              <span>Auditorio Telmex</span>
+              <span class="show-sep">§</span>
+              <span>Zapopan</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm">Boletos</a>
+          </li>
+          <li class="show-row fade-up fade-up-3">
+            <div class="show-info">
+              <span>GRC</span>
+              <span class="show-sep">§</span>
+              <span>10/12/2026</span>
+              <span class="show-sep">§</span>
+              <span>Estadio Olímpico</span>
+              <span class="show-sep">§</span>
+              <span>Atenas</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm">Boletos</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==============================
+         NEWSLETTER
+    ============================== -->
+    <section class="newsletter-section" id="noticias" aria-labelledby="newsletter-heading">
+      <h2 id="newsletter-heading">Recibe nuestras<br>noticias</h2>
+      <p>Ingresa tu correo y no te pierdas de nada</p>
+      <form class="newsletter-form" action="#" method="post" novalidate>
+        <label for="email-landing" class="sr-only">Correo electrónico</label>
+        <input type="email" id="email-landing" name="email"
+               placeholder="Ingresa tu correo"
+               required aria-required="true" />
+        <button type="submit" class="btn btn-primary">Suscribirse</button>
+      </form>
+    </section>
+
+    <!-- ==============================
+         PRODUCTOS DESTACADOS + GALERÍA
+    ============================== -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="two-col-preview">
+
+          <!-- Productos destacados -->
+          <div class="preview-block">
+            <p class="preview-label">Productos destacados</p>
+            <div class="preview-images">
+              <!-- Placeholder producto 1 -->
+              <a href="producto.html" class="img-link">
+                <div class="img-placeholder" style="aspect-ratio:1;min-height:0;"
+                     role="img" aria-label="Playera Ulvesang — placeholder">
+                  <img class="narrow-img" src="images/hoodie-male.png" alt="Sudadera con diseño de el album The Hunt">
+                </div>
+              </a>
+              <!-- Placeholder producto 2 -->
+              <a href="producto.html" class="img-link">
+                <div class="img-placeholder" style="aspect-ratio:1;min-height:0;"
+                     role="img" aria-label="Taza Ulvesang — placeholder">
+                  <img src="images/cup1.png" alt="Taza negra con logotipo de la banda Ulvesang">
+                </div>
+              </a>
+            </div>
+            <div style="text-align:center;">
+              <a href="tienda.html" class="btn btn-primary">Visita la tienda</a>
+            </div>
+          </div>
+
+          <!-- Últimas imágenes (galería) -->
+          <div class="preview-block" style="display:flex;flex-direction:column;gap:var(--sp-sm);">
+            <p class="preview-label">Últimas imágenes</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;flex:1;">
+              <div class="img-placeholder" style="min-height:100px;" role="img" aria-label="Foto de galería 1"></div>
+              <div class="img-placeholder" style="min-height:100px;" role="img" aria-label="Foto de galería 2"></div>
+              <div class="img-placeholder" style="min-height:100px;" role="img" aria-label="Foto de galería 3"></div>
+            </div>
+            <div style="text-align:center;">
+              <a href="bio.html" class="btn btn-secondary">Ver galería</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+  ============================== -->
+  <footer class="site-footer" role="contentinfo" id="contacto">
+    <div class="footer-inner">
+
+      <!-- Redes sociales -->
+      <div class="footer-social" aria-label="Redes sociales">
+        <a href="#" class="socials-icon" aria-label="Spotify">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12
+                    12-5.373 12-12S18.627 0 12 0zm5.521
+                    17.34a.75.75 0 0 1-1.03.247c-2.82-1.724-6.37-2.114-10.55-1.158
+                    a.75.75 0 1 1-.334-1.462c4.574-1.045 8.5-.6
+                    11.66 1.33a.75.75 0 0 1 .254 1.043zm1.47-3.273
+                    a.938.938 0 0 1-1.287.309c-3.228-1.984-8.147-2.56-11.965-1.4
+                    a.938.938 0 1 1-.546-1.794c4.36-1.325
+                    9.777-.682 13.49 1.6a.938.938 0 0 1 .308 1.285zm.126-3.407
+                    c-3.87-2.297-10.26-2.508-13.95-1.28
+                    a1.125 1.125 0 1 1-.712-2.133
+                    c4.235-1.412 11.28-1.137 15.81 1.553
+                    a1.125 1.125 0 1 1-1.148 1.86z"/>
+          </svg>
+        </a>
+        <a href="#" class="socials-icon" aria-label="Bandcamp">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <path d="M0 18.75l7.437-13.5H24l-7.438 13.5H0z"/>
+          </svg>
+        </a>
+        <a href="#" class="socials-icon" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 
+                    3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 
+                    3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 
+                    3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 
+                    0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 
+                    12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>  
+        </a>
+        <a href="#" class="socials-icon" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+              <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/>
+          </svg>
+        </a>
+        <a href="#" class="socials-icon" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+              <path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Nav del footer -->
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <a href="musica.html">Música</a>
+        <a href="#">Noticias</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="bio.html">Galería</a>
+        <a href="bio.html">Bio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- Newsletter footer -->
+      <form class="footer-newsletter" action="#" method="post" novalidate aria-label="Suscripción al boletín">
+        <label for="email-footer" class="sr-only">Correo electrónico</label>
+        <input type="email" id="email-footer" name="email"
+               placeholder="Ingresa tu correo"
+               required aria-required="true" />
+        <button type="submit" class="btn btn-primary btn-sm">Suscribirse</button>
+      </form>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <a href="index.html" class="footer-logo">Ulvesang</a>
+        <p class="footer-legal">
+          <a href="404.html">Aviso Legal</a> | <a href="404.html">Privacidad</a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // Toggle navegación mobile
+    function toggleNav(btn) {
+    const nav = document.getElementById('main-nav-links');
+
+    const isOpen = nav.classList.toggle('open');
+
+    btn.setAttribute('aria-expanded', isOpen);
+
+    btn.innerHTML = isOpen
+      ? '✕'
+      : `
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 6H20"/>
+        <path d="M7 12H17"/>
+        <path d="M4 18H20"/>
+      </svg>
+      `;
+    }
+  </script>
+
+  <!-- Texto accesible oculto visualmente -->
+  <style>
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+  </style>
+</body>
+</html>
